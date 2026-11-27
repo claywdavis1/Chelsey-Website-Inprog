@@ -230,7 +230,7 @@ export const contactPageContent: ContactPageContent = {
     image: identity.logo,
   },
   subtitle: "Contact",
-  description: `Reach out to us using the contact form below.`,
+  description: `Let's connect! Reach out to us using the contact form below.`,
   recipient: identity.email,
   sender: "Public Impact Partners <website@publicimpactpartners.com>",
   submitLabel: "Send Message",
